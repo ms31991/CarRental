@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\controllers\\rentalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:controllers\\rentalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\dtos\\responses\\rentalresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:dtos\\responses\\rentalresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\dtos\\requests\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:dtos\\requests\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\dtos\\requests\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:dtos\\requests\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\dtos\\responses\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:dtos\\responses\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\dtos\\requests\\rentalrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:dtos\\requests\\rentalrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\repository\\implemetations\\carrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:repository\\implemetations\\carrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\repository\\interfaces\\icarrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:repository\\interfaces\\icarrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\dtos\\responses\\carresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:dtos\\responses\\carresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\dtos\\requests\\carrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:dtos\\requests\\carrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\data\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:data\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\repository\\implemetations\\rentalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:repository\\implemetations\\rentalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\data\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:data\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|c:\\users\\hp\\desktop\\school\\v\\carrental\\repository\\interfaces\\irentalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337F514F-EAF6-4B5D-9A0C-4692FA8C57C7}|CarRental.csproj|solutionrelative:repository\\interfaces\\irentalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 266,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RentalController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Controllers\\RentalController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RentalController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Controllers\\RentalController.cs",
+              "RelativeToolTip": "Controllers\\RentalController.cs",
+              "ViewState": "AQIAAEoAAAAAAAAAAAAgwMsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:27:48.489Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:37:58.97Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Requests\\RegisterRequestDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\RegisterRequestDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Requests\\RegisterRequestDTO.cs",
+              "RelativeToolTip": "DTOs\\Requests\\RegisterRequestDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:17:46.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Responses\\LoginResponseDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\LoginResponseDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Responses\\LoginResponseDTO.cs",
+              "RelativeToolTip": "DTOs\\Responses\\LoginResponseDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:54:00.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\TokenService.cs",
+              "RelativeDocumentMoniker": "TokenService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\TokenService.cs",
+              "RelativeToolTip": "TokenService.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAswDUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T23:40:28.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RentalResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Responses\\RentalResponseDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\RentalResponseDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Responses\\RentalResponseDTO.cs",
+              "RelativeToolTip": "DTOs\\Responses\\RentalResponseDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:12:58.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RentalRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Requests\\RentalRequestDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\RentalRequestDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Requests\\RentalRequestDTO.cs",
+              "RelativeToolTip": "DTOs\\Requests\\RentalRequestDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T19:54:43.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Requests\\LoginRequestDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\LoginRequestDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Requests\\LoginRequestDTO.cs",
+              "RelativeToolTip": "DTOs\\Requests\\LoginRequestDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:54:18.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Controllers\\CarController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CarController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Controllers\\CarController.cs",
+              "RelativeToolTip": "Controllers\\CarController.cs",
+              "ViewState": "AQIAAGYAAAAAAAAAAADwv4MAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T22:38:48.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAwwGMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T23:27:43.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICarRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Repository\\Interfaces\\ICarRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interfaces\\ICarRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Repository\\Interfaces\\ICarRepository.cs",
+              "RelativeToolTip": "Repository\\Interfaces\\ICarRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T16:36:14.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CarRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Repository\\Implemetations\\CarRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Implemetations\\CarRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Repository\\Implemetations\\CarRepository.cs",
+              "RelativeToolTip": "Repository\\Implemetations\\CarRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T15:00:28.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CarResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Responses\\CarResponseDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\CarResponseDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Responses\\CarResponseDTO.cs",
+              "RelativeToolTip": "DTOs\\Responses\\CarResponseDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:33:11.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CarRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Requests\\CarRequestDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\CarRequestDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\DTOs\\Requests\\CarRequestDTO.cs",
+              "RelativeToolTip": "DTOs\\Requests\\CarRequestDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T19:54:19.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Data\\Car.cs",
+              "RelativeDocumentMoniker": "Data\\Car.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Data\\Car.cs",
+              "RelativeToolTip": "Data\\Car.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:34:12.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RentalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Repository\\Implemetations\\RentalRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Implemetations\\RentalRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Repository\\Implemetations\\RentalRepository.cs",
+              "RelativeToolTip": "Repository\\Implemetations\\RentalRepository.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAwDsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T14:59:58.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IRentalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Repository\\Interfaces\\IRentalRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interfaces\\IRentalRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Repository\\Interfaces\\IRentalRepository.cs",
+              "RelativeToolTip": "Repository\\Interfaces\\IRentalRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T14:48:46.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:33:55.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-21T16:08:54.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Rental.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Data\\Rental.cs",
+              "RelativeDocumentMoniker": "Data\\Rental.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SCHOOL\\V\\CarRental\\Data\\Rental.cs",
+              "RelativeToolTip": "Data\\Rental.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:34:21.217Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
